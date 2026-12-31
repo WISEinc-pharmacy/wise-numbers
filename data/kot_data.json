@@ -29,14 +29,14 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 54,
-          "avgOvertimeHours": 18
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 1,
-          "overtimeHours": 20.3,
-          "avgOvertimeHours": 20.3
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     },
@@ -68,14 +68,14 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 57.8,
-          "avgOvertimeHours": 19.3
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 1,
-          "overtimeHours": 22.3,
-          "avgOvertimeHours": 22.3
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     },
@@ -107,14 +107,14 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 59,
-          "avgOvertimeHours": 19.7
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 1,
-          "overtimeHours": 18,
-          "avgOvertimeHours": 18
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     },
@@ -146,14 +146,14 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 55,
-          "avgOvertimeHours": 18.3
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 1,
-          "overtimeHours": 18.5,
-          "avgOvertimeHours": 18.5
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     },
@@ -185,14 +185,14 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 59.3,
-          "avgOvertimeHours": 19.8
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 1,
-          "overtimeHours": 14.3,
-          "avgOvertimeHours": 14.3
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     },
@@ -224,20 +224,20 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 44,
-          "avgOvertimeHours": 14.7
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 2,
-          "overtimeHours": 17.5,
-          "avgOvertimeHours": 8.8
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "アイ調剤薬局",
           "count": 1,
-          "overtimeHours": 9.8,
-          "avgOvertimeHours": 9.8
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     },
@@ -269,20 +269,20 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 70.5,
-          "avgOvertimeHours": 23.5
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 2,
-          "overtimeHours": 38.3,
-          "avgOvertimeHours": 19.1
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "アイ調剤薬局",
           "count": 1,
-          "overtimeHours": 0,
-          "avgOvertimeHours": 0
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     },
@@ -314,20 +314,20 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 48,
-          "avgOvertimeHours": 16
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 2,
-          "overtimeHours": 29.8,
-          "avgOvertimeHours": 14.9
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "アイ調剤薬局",
           "count": 1,
-          "overtimeHours": 0,
-          "avgOvertimeHours": 0
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     },
@@ -359,20 +359,20 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 49.5,
-          "avgOvertimeHours": 16.5
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 2,
-          "overtimeHours": 27.3,
-          "avgOvertimeHours": 13.6
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "アイ調剤薬局",
           "count": 1,
-          "overtimeHours": 0,
-          "avgOvertimeHours": 0
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     },
@@ -404,20 +404,20 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 56.3,
-          "avgOvertimeHours": 18.8
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 2,
-          "overtimeHours": 35.5,
-          "avgOvertimeHours": 17.8
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "アイ調剤薬局",
           "count": 1,
-          "overtimeHours": 0,
-          "avgOvertimeHours": 0
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     },
@@ -449,20 +449,20 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 49,
-          "avgOvertimeHours": 16.3
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 2,
-          "overtimeHours": 30.5,
-          "avgOvertimeHours": 15.3
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "アイ調剤薬局",
           "count": 1,
-          "overtimeHours": 0,
-          "avgOvertimeHours": 0
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     },
@@ -494,20 +494,20 @@
         {
           "name": "我孫子",
           "count": 3,
-          "overtimeHours": 0,
-          "avgOvertimeHours": 0
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "柏さくら台",
           "count": 2,
-          "overtimeHours": 0,
-          "avgOvertimeHours": 0
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         },
         {
           "name": "アイ調剤薬局",
           "count": 1,
-          "overtimeHours": 0,
-          "avgOvertimeHours": 0
+          "overtimeHours": "非公開",
+          "avgOvertimeHours": "非公開"
         }
       ]
     }

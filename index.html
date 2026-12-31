@@ -152,8 +152,8 @@ function render(data) {
   document.getElementById('divisionGrid').innerHTML = monthly.divisions.map(d => `
     <div class="division-card">
       <div class="name">${d.name}</div>
-      <div class="overtime">${d.avgOvertimeHours}h</div>
-      <div class="stat">${d.count}名 | 合計${d.overtimeHours}h</div>
+      <div class="overtime">${typeof d.avgOvertimeHours === 'number' ? d.avgOvertimeHours + 'h' : d.avgOvertimeHours}</div>
+      <div class="stat">${d.count}名 | 合計${typeof d.overtimeHours === 'number' ? d.overtimeHours + 'h' : d.overtimeHours}</div>
     </div>
   `).join('');
 
